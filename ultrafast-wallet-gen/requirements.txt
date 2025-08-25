@@ -1,0 +1,6 @@
+bip-utils
+numba
+numpy
+flask
+aiohttp
+requests
